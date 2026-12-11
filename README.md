@@ -4,7 +4,7 @@ Projet Power BI de la SAE Reporting (IUT SD2, semestre 3), pour le client fictif
 
 ## Liens
 
-- Espace de travail Power BI : [app.powerbi.com](https://app.powerbi.com/groups/99875df5-f940-40c3-a755-5590a6eac0bd/list?experience=power-bi). Le professeur y a accès en administrateur.
+- Espace de travail Power BI : [app.powerbi.com](https://app.powerbi.com/groups/99875df5-f940-40c3-a755-5590a6eac0bd/list?experience=power-bi)
 - Vidéo de présentation (5 min) : [youtu.be/TlSQrbT9J8k](https://youtu.be/TlSQrbT9J8k)
 - Maquette Canva : [canva.link/8imhljxqewrupml](https://canva.link/8imhljxqewrupml)
 
