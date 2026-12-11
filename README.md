@@ -54,4 +54,4 @@ Couleurs : bleu Enedis `#1423DC`, bleu nuit `#0B1460`, vert clair `#96CD32`, aus
 
 ## Équipe
 
-*à compléter*
+Groupe SAE : FRANCISCO Adonai, KRAOUCHI Ilyes, ARIOUA Badis 
